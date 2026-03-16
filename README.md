@@ -31,12 +31,12 @@ An Android application that allows users to discover artworks and galleries from
 - Take a photo or upload from gallery for any visited artwork
 - Photos saved to Firebase Storage
 - Point rewards system:
-    - 1–5 photos = **10 points**
-    - 6–10 photos = **20 points** (max per artwork)
+  - 1–5 photos = **10 points**
+  - 6–10 photos = **20 points** (max per artwork)
 - Achievement badges based on total points:
-    - 🔭 **Explorer** — 0 to 100 points
-    - 🎨 **Curator** — 101 to 250 points
-    - 🏛️ **Archivist** — 251 to 500 points
+  - 🔭 **Explorer** — 0 to 100 points
+  - 🎨 **Curator** — 101 to 250 points
+  - 🏛️ **Archivist** — 251 to 500 points
 
 ### 👤 Profile
 - View your current badge, total points, and progress to next badge
@@ -91,11 +91,22 @@ com.example.artfinder
 
 1. Clone the repository
 2. Open in Android Studio
-3. Add your own `google-services.json` from Firebase Console to the `app/` directory
-4. Add your Google Maps API key to `AndroidManifest.xml`
+3. Create a Firebase project and download `google-services.json` to the `app/` directory
+4. Create a `local.properties` file in the root of the project and add your Google Maps API key:
+```
+MAPS_API_KEY=your_maps_api_key_here
+```
 5. Build and run on an emulator or physical device (API 24+)
 
-> ⚠️ `google-services.json` is not included in this repository for security reasons. You must create your own Firebase project and download the config file.
+> ⚠️ `google-services.json` and `local.properties` are not included in this repository for security reasons. You must create your own Firebase project and obtain your own API keys.
+
+---
+
+## Security
+
+- `google-services.json` is excluded from version control via `.gitignore`
+- Google Maps API key is stored in `local.properties` (excluded from version control) and injected at build time via `build.gradle.kts` using `gradleLocalProperties`
+- Maps API key is restricted in Google Cloud Console to this app's package name and SHA-1 fingerprint
 
 ---
 
