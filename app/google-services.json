@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "302395694790",
+    "project_id": "artfinder-f0e2e",
+    "storage_bucket": "artfinder-f0e2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302395694790:android:4ee693b4356aa5a4f1c1c7",
+        "android_client_info": {
+          "package_name": "com.example.artfinder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdI2-4DLjl0CpZi5LOL0dPtd6c9g9-F20"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
